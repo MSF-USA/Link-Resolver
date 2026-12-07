@@ -21,7 +21,7 @@ lto = "thin"
 strip = true
 
 [dependencies]
-eframe = { version = "0.37.0", optional = true, default-features = false, features = ["default_fonts", "glow", "x11", "wayland", "clipboard", "accesskit", "persistence"] }
+eframe = { version = "0.38.0", optional = true, default-features = false, features = ["default_fonts", "glow", "x11", "wayland", "clipboard", "accesskit", "persistence"] }
 rfd = { version = "0.18.0", optional = true }
 csv = "1.4.0"
 # Feature unification selects ring for Rust TLS; no OpenSSL installation needed.
